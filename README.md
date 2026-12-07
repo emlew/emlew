@@ -7,8 +7,11 @@ I'm a software engineer at **[MISO](https://www.misoenergy.org/)**, building too
 - Currently learning: energy markets, Spring Boot, and AI-assisted development workflows
 ## Tech I work with
 **Languages:** Python · SQL · TypeScript · JavaScript · Java · C++
+
 **Frontend:** React · Vue.js · Material UI
+
 **Cloud & DevOps:** AWS (Lambda, SNS, DynamoDB) · Docker · Terraform / Terragrunt · Ansible · CI/CD
+
 **Data:** PostgreSQL · DynamoDB · Supabase · data visualization and modeling
 ## Featured project
 - **[emilymlewis.dev](https://www.emilymlewis.dev):** my personal website and portfolio.
